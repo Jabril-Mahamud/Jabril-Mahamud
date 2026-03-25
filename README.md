@@ -12,12 +12,12 @@ I'm now working on **platform engineering and observability**, using:
 - Improving service reliability, debugging workflows, and system observability across microservices 
 
 ### Technical Background
-**Languages:** Go, TypeScript, Python, C#, JavaScript, SQL 
-**Frontend:** React, Next.js 
-**Backend & APIs:** Node.js, Django, ASP.NET, Express 
-**Cloud & Infrastructure:** Kubernetes, Docker, Helm, AWS, Azure 
-**Observability:** Grafana, Loki, Tempo, Prometheus, Mimir 
-**Databases:** PostgreSQL, MySQL, MongoDB, DynamoDB 
+- **Languages:** Go, TypeScript, Python, C#, JavaScript, SQL
+- **Frontend:** React, Next.js
+- **Backend & APIs:** Node.js, Django, ASP.NET, Express
+- **Cloud & Infrastructure:** Kubernetes, Docker, Helm, AWS, Azure
+- **Observability:** Grafana, Loki, Tempo, Prometheus, Mimir
+- **Databases:** PostgreSQL, MySQL, MongoDB, DynamoDB
 
 ### Current Learning Focus
 I'm actively deepening my knowledge in:
