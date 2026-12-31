@@ -1,87 +1,33 @@
-# Hi, I'm Jabril ✌️
+# Hi, I'm Jabril
 
-I'm a Software Engineer with 4 years of experience building and maintaining production systems at **BP** 💼.
+I'm a platform engineer in London. I build tools that make deploying apps simple.
 
-I've worked across the full stack, from React frontends and RESTful APIs to backend microservices, cloud infrastructure, and more recently, **platform engineering and observability** 🔍.
+I started in full-stack work, with four years on production systems from React frontends to backend services. Now I work on Kubernetes, internal tooling and observability.
 
-I'm currently working with **Kubernetes**, **Go**, and the **LGTM observability stack** (Loki, Grafana, Tempo, Mimir), focusing on improving how we monitor, debug, and scale distributed systems 💻.
+## What I'm building
 
----
+**[YON](https://github.com/Jabril-Mahamud/yon)**: a self-hosted platform for deploying full-stack apps. Give it a repo link and it builds the app, ships it, gives it an address and sets up a database. Every change is a git commit that ArgoCD syncs. I run my own apps on it every day.
+*Go, Kubernetes, ArgoCD, Crossplane, Helm*
 
-## What I Do at BP
+[![How YON takes an app from a repo link to a running pod](https://raw.githubusercontent.com/Jabril-Mahamud/yon/main/docs/images/how-it-works.svg)](https://github.com/Jabril-Mahamud/yon#how-it-works)
 
-**Current Focus:**
+**[leo-queue](https://github.com/Jabril-Mahamud/leo-queue)**: a queue for my self-hosted AI assistant, which shares one graphics card with my games. It decides whether each request runs, waits, merges with a newer one or gets skipped.
+*Python, FastAPI, Postgres*
 
-I'm now working on **platform engineering and observability**, using:
+**[Journalist](https://github.com/Jabril-Mahamud/journalist)**: a journaling app with structured templates, and your Todoist tasks next to what you write. It runs on YON.
+*Next.js, TypeScript, FastAPI, Postgres*
 
-- **Kubernetes** for container orchestration and cluster management  
-- **Go** for building internal tooling and backend services  
-- **LGTM Stack** (Loki, Grafana, Tempo, Mimir) for distributed tracing, logging, and metrics  
-- Improving service reliability, debugging workflows, and system observability across microservices  
+**[HueBLE](https://github.com/Jabril-Mahamud/HueBLE)**: control Philips Hue bulbs over Bluetooth, with no bridge.
+*Python*
 
----
+## What I work with
 
-## Technical Background
-
-- **Languages:** Go, TypeScript, Python, C#, JavaScript, SQL  
-- **Frontend:** React, Next.js  
-- **Backend & APIs:** Node.js, Django, ASP.NET, Express  
-- **Cloud & Infrastructure:** Kubernetes, Docker, Helm, AWS, Azure  
-- **Observability:** Grafana, Loki, Tempo, Prometheus, Mimir  
-- **Databases:** PostgreSQL, MySQL, MongoDB, DynamoDB  
-
----
-
-## Current Learning Focus
-
-I'm actively deepening my knowledge in:
-
-- **Kubernetes internals**, understanding pods, deployments, services, operators, and cluster management  
-- **Go** for building efficient, production-grade backend services and tooling  
-- **Distributed tracing and observability**, using Tempo, Loki, and Grafana to debug and optimize microservices  
-- **Platform engineering patterns**, applying full-stack experience to infrastructure and developer experience challenges  
-
----
-
-## Key Projects
-
-### Energy Market Analytics Platform (BP)
-
-Built scalable microservices processing large energy market datasets using **Node.js, C#, React, TypeScript**, and **Azure Functions**.
-
-Developed real-time dashboards and integrated API Management for notification workflows.
-
-### Real-time Data Processing Pipeline (BP)
-
-Created a Python-based **AWS EC2 monitoring system** with real-time analytics dashboards using **React and Django**, improving operational visibility and resource tracking.
-
----
-
-## What I'm Working Toward
-
-- Building **production-grade Kubernetes expertise** through hands-on work  
-- Writing clean, efficient **Go code** for backend services and internal tooling  
-- Contributing to **observability infrastructure** that helps teams understand and improve their systems  
-- Bridging the gap between **product engineering and platform engineering**  
-
----
-
-## Notes
-
-I've spent 4 years at BP working across different layers of the stack. While much of my work is internal and not public, I'm always happy to discuss:
-
-- **Cloud-native engineering**  
-- **Observability**  
-- **Microservices architecture**  
-- **Full-stack development** 🤔  
-
-Currently based in **London, UK** 👋
-
----
+- **Platform:** Kubernetes, Helm, ArgoCD, Crossplane, Docker, AWS, Azure
+- **Observability:** Grafana, Loki, Tempo, Prometheus, Mimir
+- **Languages:** Go, Python, TypeScript, C#, SQL
+- **Apps:** FastAPI, React, Next.js, PostgreSQL
 
 ## Contact
 
-Feel free to reach out:
-
-- Email: jabrilmahamud2907@gmail.com  
-- Discord: cilmi_doone  
+- Email: jabrilmahamud2907@gmail.com
+- Discord: cilmi_doone
